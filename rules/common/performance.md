@@ -2,20 +2,22 @@
 
 ## Model Selection Strategy
 
-**Haiku 4.5** (90% of Sonnet capability, 3x cost savings):
+**Haiku 4.5** (cheapest tier, ~3x cost savings over Sonnet):
 - Lightweight agents with frequent invocation
-- Pair programming and code generation
-- Worker agents in multi-agent systems
+- Trivial mechanical sweeps and transforms
+- High-fan-out worker agents in multi-agent systems
 
-**Sonnet 4.6** (Best coding model):
-- Main development work
+**Sonnet 4.6** (strong, cost-efficient coding model):
+- Bounded, well-specified implementation tasks
+- Parallel worker agents executing a tight blueprint
+- Narrow-lens review passes
+
+**Fable 5 / Opus 4.8** (deepest reasoning, best coding):
+- Main development work and planning
 - Orchestrating multi-agent workflows
-- Complex coding tasks
-
-**Opus 4.6** (Deepest reasoning):
 - Complex architectural decisions
-- Maximum reasoning requirements
-- Research and analysis tasks
+- Verification and review gates
+- Anything touching subtle domain logic
 
 ## Context Window Management
 
